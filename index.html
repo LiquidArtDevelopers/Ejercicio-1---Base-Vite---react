@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ejercicio-1---base-vite---react</title>
+  </head>
+  <body>
+    <!--
+      Este div es el punto de montaje de React.
+      Al cargar la pagina, todavia esta vacio. React buscara el id "root"
+      desde main.jsx y colocara dentro de este div toda la aplicacion.
+    -->
+    <div id="root"></div>
+
+    <!--
+      Vite carga este archivo como modulo de JavaScript.
+      Desde main.jsx empieza el flujo de React: importar dependencias,
+      buscar #root y renderizar el componente principal App.
+    -->
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
