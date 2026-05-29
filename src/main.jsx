@@ -13,13 +13,15 @@ import './index.css'
 // App es el componente principal de nuestra aplicacion.
 // Lo importamos aqui porque main.jsx es el punto de entrada de React.
 import App from './App.jsx'
-
+ 
 // document.getElementById('root') busca en index.html el div con id="root".
 // createRoot(...) crea la raiz de React sobre ese div.
 // render(...) indica que componente queremos mostrar dentro de esa raiz.
-createRoot(document.getElementById('root')).render(
+createRoot(document.querySelector('#root')).render(
   <StrictMode>
     {/* App se escribe como etiqueta porque en React los componentes se usan asi. */}
     <App />
   </StrictMode>,
 )
+
+ 

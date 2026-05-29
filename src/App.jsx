@@ -8,6 +8,9 @@ import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import heroImg from './assets/hero.png'
 
+
+import heroImg2 from './assets/hero.png'
+
 // App.css se importa aqui porque contiene estilos usados por este componente.
 // index.css queda para estilos globales y App.css para la vista principal.
 import './App.css'
@@ -34,6 +37,7 @@ function App() {
           <img src={heroImg} className="base" width="170" height="179" alt="" />
           <img src={reactLogo} className="framework" alt="React logo" />
           <img src={viteLogo} className="vite" alt="Vite logo" />
+          <img src={heroImg2} alt="" />
         </div>
         <div>
           <h1>Get started</h1>
@@ -52,7 +56,7 @@ function App() {
           Count is {count}
         </button>
       </section>
-
+      
       {/* Separador visual. No tiene logica de React, solo ayuda al diseno. */}
       <div className="ticks"></div>
 
